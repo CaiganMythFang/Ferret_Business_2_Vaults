@@ -181,6 +181,30 @@
           },
           "weight": 65
         },
+         {
+          "value": {
+            "OFFER": {
+              "item": "the_vault:scepter",
+              "nbt": "{\"the_vault:gear_roll_type_pool\":\"shop_pedestal\",\"the_vault:is_loot\":\"true\"}"
+            },
+            "CURRENCY": "the_vault:vault_gold",
+            "MIN_COST": 4,
+            "MAX_COST": 8
+          },
+          "weight": 65
+        },
+         {
+          "value": {
+            "OFFER": {
+              "item": "the_vault:dagger",
+              "nbt": "{\"the_vault:gear_roll_type_pool\":\"shop_pedestal\",\"the_vault:is_loot\":\"true\"}"
+            },
+            "CURRENCY": "the_vault:vault_gold",
+            "MIN_COST": 4,
+            "MAX_COST": 8
+          },
+          "weight": 65
+        },
         {
           "value": {
             "OFFER": {
@@ -444,6 +468,30 @@
         {
           "value": {
             "OFFER": {
+              "item": "the_vault:scepter",
+              "nbt": "{\"the_vault:gear_roll_type_pool\":\"shop_pedestal\",\"the_vault:is_loot\":\"true\"}"
+            },
+            "CURRENCY": "the_vault:vault_gold",
+            "MIN_COST": 16,
+            "MAX_COST": 24
+          },
+          "weight": 65
+        },
+        {
+          "value": {
+            "OFFER": {
+              "item": "the_vault:dagger",
+              "nbt": "{\"the_vault:gear_roll_type_pool\":\"shop_pedestal\",\"the_vault:is_loot\":\"true\"}"
+            },
+            "CURRENCY": "the_vault:vault_gold",
+            "MIN_COST": 16,
+            "MAX_COST": 24
+          },
+          "weight": 65
+        },
+        {
+          "value": {
+            "OFFER": {
               "item": "the_vault:inscription",
               "nbt": "{pool:\"the_vault:bounty\"}"
             },
@@ -522,7 +570,7 @@
         {
           "value": {
             "OFFER": {
-              "item": "the_vault:vault_catalyst_chaos"
+              "item": "the_vault:crystal_seal_chaos"
             },
             "CURRENCY": "the_vault:vault_gold",
             "MIN_COST": 32,
@@ -1080,6 +1128,30 @@
         {
           "value": {
             "OFFER": {
+              "item": "the_vault:scepter",
+              "nbt": "{\"the_vault:gear_roll_type_pool\":\"shop_pedestal\",\"the_vault:is_loot\":\"true\"}"
+            },
+            "CURRENCY": "the_vault:vault_gold",
+            "MIN_COST": 24,
+            "MAX_COST": 32
+          },
+          "weight": 65
+        },
+        {
+          "value": {
+            "OFFER": {
+              "item": "the_vault:dagger",
+              "nbt": "{\"the_vault:gear_roll_type_pool\":\"shop_pedestal\",\"the_vault:is_loot\":\"true\"}"
+            },
+            "CURRENCY": "the_vault:vault_gold",
+            "MIN_COST": 24,
+            "MAX_COST": 32
+          },
+          "weight": 65
+        },
+        {
+          "value": {
+            "OFFER": {
               "item": "the_vault:inscription",
               "nbt": "{pool:\"the_vault:bounty\"}"
             },
@@ -1271,17 +1343,6 @@
         {
           "value": {
             "OFFER": {
-              "item": "the_vault:lost_bounty"
-            },
-            "CURRENCY": "the_vault:vault_gold",
-            "MIN_COST": 24,
-            "MAX_COST": 64
-          },
-          "weight": 20
-        },
-        {
-          "value": {
-            "OFFER": {
               "item": "the_vault:key_piece"
             },
             "CURRENCY": "the_vault:vault_gold",
@@ -1304,7 +1365,7 @@
         {
           "value": {
             "OFFER": {
-              "item": "the_vault:vault_catalyst_chaos"
+              "item": "the_vault:crystal_seal_chaos"
             },
             "CURRENCY": "the_vault:vault_gold",
             "MIN_COST": 32,
@@ -2196,17 +2257,6 @@
         {
           "value": {
             "OFFER": {
-              "item": "the_vault:lost_bounty"
-            },
-            "CURRENCY": "the_vault:vault_gold",
-            "MIN_COST": 24,
-            "MAX_COST": 64
-          },
-          "weight": 20
-        },
-        {
-          "value": {
-            "OFFER": {
               "item": "the_vault:key_piece"
             },
             "CURRENCY": "the_vault:vault_gold",
@@ -2229,7 +2279,7 @@
         {
           "value": {
             "OFFER": {
-              "item": "the_vault:vault_catalyst_chaos"
+              "item": "the_vault:crystal_seal_chaos"
             },
             "CURRENCY": "the_vault:vault_gold",
             "MIN_COST": 32,
@@ -2532,6 +2582,30 @@
           "value": {
             "OFFER": {
               "item": "the_vault:battlestaff",
+              "nbt": "{\"the_vault:gear_roll_type_pool\":\"shop_pedestal\",\"the_vault:is_loot\":\"true\"}"
+            },
+            "CURRENCY": "the_vault:vault_gold",
+            "MIN_COST": 24,
+            "MAX_COST": 32
+          },
+          "weight": 24
+        },
+        {
+          "value": {
+            "OFFER": {
+              "item": "the_vault:scepter",
+              "nbt": "{\"the_vault:gear_roll_type_pool\":\"shop_pedestal\",\"the_vault:is_loot\":\"true\"}"
+            },
+            "CURRENCY": "the_vault:vault_gold",
+            "MIN_COST": 24,
+            "MAX_COST": 32
+          },
+          "weight": 24
+        },
+        {
+          "value": {
+            "OFFER": {
+              "item": "the_vault:dagger",
               "nbt": "{\"the_vault:gear_roll_type_pool\":\"shop_pedestal\",\"the_vault:is_loot\":\"true\"}"
             },
             "CURRENCY": "the_vault:vault_gold",

@@ -603,18 +603,7 @@
         {
           "value": {
             "OFFER": {
-              "item": "the_vault:lost_bounty"
-            },
-            "CURRENCY": "the_vault:vault_gold",
-            "MIN_COST": 24,
-            "MAX_COST": 64
-          },
-          "weight": 20
-        },
-        {
-          "value": {
-            "OFFER": {
-              "item": "the_vault:vault_catalyst_chaos"
+              "item": "the_vault:crystal_seal_chaos"
             },
             "CURRENCY": "the_vault:vault_gold",
             "MIN_COST": 32,
@@ -762,6 +751,30 @@
           "value": {
             "OFFER": {
               "item": "the_vault:battlestaff",
+              "nbt": "{\"the_vault:gear_roll_type_pool\":\"gear_treasure\",\"the_vault:is_loot\":\"true\"}"
+            },
+            "CURRENCY": "the_vault:vault_gold",
+            "MIN_COST": 24,
+            "MAX_COST": 32
+          },
+          "weight": 24
+        },
+        {
+          "value": {
+            "OFFER": {
+              "item": "the_vault:scepter",
+              "nbt": "{\"the_vault:gear_roll_type_pool\":\"gear_treasure\",\"the_vault:is_loot\":\"true\"}"
+            },
+            "CURRENCY": "the_vault:vault_gold",
+            "MIN_COST": 24,
+            "MAX_COST": 32
+          },
+          "weight": 24
+        },
+        {
+          "value": {
+            "OFFER": {
+              "item": "the_vault:dagger",
               "nbt": "{\"the_vault:gear_roll_type_pool\":\"gear_treasure\",\"the_vault:is_loot\":\"true\"}"
             },
             "CURRENCY": "the_vault:vault_gold",

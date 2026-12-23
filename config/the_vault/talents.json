@@ -4,6 +4,82 @@
     "skills": [
       {
         "type": "tiered",
+        "id": "Dual_Striker",
+        "name": "Dual Striker",
+        "maxLearnableTier": 4,
+        "tiers": [
+          {
+            "type": "dual_wield_gear_attribute",
+            "attributes": [
+              "the_vault:damage_increase",
+              "the_vault:movement_speed",
+              "the_vault:attack_speed_percent"
+            ],
+            "values": [
+              0.15,
+              0.05,
+              0.15
+            ],
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0,
+            "id": "dual_striker_1"
+          },
+          {
+            "type": "dual_wield_gear_attribute",
+            "attributes": [
+              "the_vault:damage_increase",
+              "the_vault:movement_speed",
+              "the_vault:attack_speed_percent"
+            ],
+            "values": [
+              0.225,
+              0.075,
+              0.225
+            ],
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0,
+            "id": "dual_striker_2"
+          },
+          {
+            "type": "dual_wield_gear_attribute",
+            "attributes": [
+              "the_vault:damage_increase",
+              "the_vault:movement_speed",
+              "the_vault:attack_speed_percent"
+            ],
+            "values": [
+              0.3,
+              0.1,
+              0.3
+            ],
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0,
+            "id": "dual_striker_3"
+          },
+          {
+            "type": "dual_wield_gear_attribute",
+            "attributes": [
+              "the_vault:damage_increase",
+              "the_vault:movement_speed",
+              "the_vault:attack_speed_percent"
+            ],
+            "values": [
+              0.375,
+              0.125,
+              0.375
+            ],
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0,
+            "id": "dual_striker_4"
+          }
+        ]
+      },
+      {
+        "type": "tiered",
         "id": "Intelligence",
         "name": "Intelligence",
         "maxLearnableTier": 4,
@@ -50,7 +126,7 @@
             "value": 40.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_5"
           },
           {
@@ -59,7 +135,7 @@
             "value": 48.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_6"
           },
           {
@@ -68,7 +144,7 @@
             "value": 56.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_7"
           },
           {
@@ -77,7 +153,7 @@
             "value": 64.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_8"
           },
           {
@@ -86,7 +162,7 @@
             "value": 72.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_9"
           },
           {
@@ -95,7 +171,7 @@
             "value": 80.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_10"
           },
           {
@@ -104,7 +180,7 @@
             "value": 88.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_11"
           },
           {
@@ -113,7 +189,7 @@
             "value": 96.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_12"
           },
           {
@@ -122,7 +198,7 @@
             "value": 108.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_13"
           },
           {
@@ -131,7 +207,7 @@
             "value": 116.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_14"
           },
           {
@@ -140,7 +216,7 @@
             "value": 124.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_15"
           },
           {
@@ -149,7 +225,7 @@
             "value": 132.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_16"
           },
           {
@@ -158,7 +234,7 @@
             "value": 140.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_17"
           },
           {
@@ -167,7 +243,7 @@
             "value": 148.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_18"
           },
           {
@@ -176,7 +252,7 @@
             "value": 156.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_19"
           },
           {
@@ -185,7 +261,7 @@
             "value": 164.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_20"
           },
           {
@@ -194,7 +270,7 @@
             "value": 172.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_21"
           },
           {
@@ -203,7 +279,7 @@
             "value": 180.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_22"
           },
           {
@@ -212,7 +288,7 @@
             "value": 188.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_23"
           },
           {
@@ -221,7 +297,7 @@
             "value": 196.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_24"
           },
           {
@@ -230,7 +306,7 @@
             "value": 204.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_25"
           },
           {
@@ -239,7 +315,7 @@
             "value": 212.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_26"
           },
           {
@@ -248,7 +324,7 @@
             "value": 220.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_27"
           },
           {
@@ -257,7 +333,7 @@
             "value": 228.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_28"
           },
           {
@@ -266,7 +342,7 @@
             "value": 236.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_29"
           },
           {
@@ -275,7 +351,7 @@
             "value": 242.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "intelligence_30"
           }
         ]
@@ -310,7 +386,7 @@
             "value": 0.45,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "haste_3"
           },
           {
@@ -319,7 +395,7 @@
             "value": 0.6,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "haste_4"
           },
           {
@@ -606,7 +682,7 @@
             "value": 28.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_5"
           },
           {
@@ -615,7 +691,7 @@
             "value": 34.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_6"
           },
           {
@@ -624,7 +700,7 @@
             "value": 40.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_7"
           },
           {
@@ -633,7 +709,7 @@
             "value": 46.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_8"
           },
           {
@@ -642,7 +718,7 @@
             "value": 52.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_9"
           },
           {
@@ -651,7 +727,7 @@
             "value": 58.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_10"
           },
           {
@@ -660,7 +736,7 @@
             "value": 62.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_11"
           },
           {
@@ -669,7 +745,7 @@
             "value": 68.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_12"
           },
           {
@@ -678,7 +754,7 @@
             "value": 72.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_13"
           },
           {
@@ -687,7 +763,7 @@
             "value": 76.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_14"
           },
           {
@@ -696,7 +772,7 @@
             "value": 80.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_15"
           },
           {
@@ -705,7 +781,7 @@
             "value": 84.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_16"
           },
           {
@@ -714,7 +790,7 @@
             "value": 88.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_17"
           },
           {
@@ -723,7 +799,7 @@
             "value": 92.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_18"
           },
           {
@@ -732,7 +808,7 @@
             "value": 96.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_19"
           },
           {
@@ -741,7 +817,7 @@
             "value": 100.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_20"
           },
           {
@@ -750,7 +826,7 @@
             "value": 104.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_21"
           },
           {
@@ -759,7 +835,7 @@
             "value": 108.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_22"
           },
           {
@@ -768,7 +844,7 @@
             "value": 112.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_23"
           },
           {
@@ -777,7 +853,7 @@
             "value": 116.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_24"
           },
           {
@@ -786,7 +862,7 @@
             "value": 120.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_25"
           },
           {
@@ -795,7 +871,7 @@
             "value": 124.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_26"
           },
           {
@@ -804,7 +880,7 @@
             "value": 128.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_27"
           },
           {
@@ -813,7 +889,7 @@
             "value": 132.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_28"
           },
           {
@@ -822,7 +898,7 @@
             "value": 136.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_29"
           },
           {
@@ -831,7 +907,7 @@
             "value": 140.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "might_30"
           }
         ]
@@ -1727,7 +1803,7 @@
             "value": 0.25,
             "learnPointCost": 8,
             "regretPointCost": 4,
-            "unlockLevel": 25
+            "unlockLevel": 0
           },
           {
             "type": "gear_attribute",
@@ -1766,7 +1842,7 @@
             "value": 0.03,
             "learnPointCost": 5,
             "regretPointCost": 1,
-            "unlockLevel": 25
+            "unlockLevel": 0
           },
           {
             "type": "gear_attribute",
@@ -1774,7 +1850,7 @@
             "value": 0.06,
             "learnPointCost": 5,
             "regretPointCost": 1,
-            "unlockLevel": 25
+            "unlockLevel": 0
           },
           {
             "type": "gear_attribute",
@@ -1782,7 +1858,7 @@
             "value": 0.09,
             "learnPointCost": 5,
             "regretPointCost": 1,
-            "unlockLevel": 25
+            "unlockLevel": 0
           },
           {
             "type": "gear_attribute",
@@ -1790,7 +1866,7 @@
             "value": 0.12,
             "learnPointCost": 5,
             "regretPointCost": 1,
-            "unlockLevel": 25
+            "unlockLevel": 0
           }
         ]
       },
@@ -1805,7 +1881,7 @@
             "value": 1.0,
             "learnPointCost": 5,
             "regretPointCost": 1,
-            "unlockLevel": 25
+            "unlockLevel": 0
           },
           {
             "type": "gear_attribute",
@@ -1813,7 +1889,7 @@
             "value": 1.25,
             "learnPointCost": 5,
             "regretPointCost": 1,
-            "unlockLevel": 25
+            "unlockLevel": 0
           },
           {
             "type": "gear_attribute",
@@ -1821,7 +1897,7 @@
             "value": 1.5,
             "learnPointCost": 5,
             "regretPointCost": 1,
-            "unlockLevel": 25
+            "unlockLevel": 0
           },
           {
             "type": "gear_attribute",
@@ -1829,7 +1905,7 @@
             "value": 1.75,
             "learnPointCost": 5,
             "regretPointCost": 1,
-            "unlockLevel": 25
+            "unlockLevel": 0
           }
         ]
       },
@@ -1844,7 +1920,7 @@
             "value": 0.03,
             "learnPointCost": 5,
             "regretPointCost": 1,
-            "unlockLevel": 25
+            "unlockLevel": 0
           },
           {
             "type": "gear_attribute",
@@ -1852,7 +1928,7 @@
             "value": 0.06,
             "learnPointCost": 5,
             "regretPointCost": 1,
-            "unlockLevel": 25
+            "unlockLevel": 0
           },
           {
             "type": "gear_attribute",
@@ -1860,7 +1936,7 @@
             "value": 0.09,
             "learnPointCost": 5,
             "regretPointCost": 1,
-            "unlockLevel": 25
+            "unlockLevel": 0
           },
           {
             "type": "gear_attribute",
@@ -1868,7 +1944,7 @@
             "value": 0.12,
             "learnPointCost": 5,
             "regretPointCost": 1,
-            "unlockLevel": 25
+            "unlockLevel": 0
           }
         ]
       },
@@ -1883,7 +1959,7 @@
             "value": 0.1,
             "learnPointCost": 5,
             "regretPointCost": 1,
-            "unlockLevel": 25
+            "unlockLevel": 0
           },
           {
             "type": "gear_attribute",
@@ -1891,7 +1967,7 @@
             "value": 0.2,
             "learnPointCost": 5,
             "regretPointCost": 1,
-            "unlockLevel": 25
+            "unlockLevel": 0
           },
           {
             "type": "gear_attribute",
@@ -1899,7 +1975,7 @@
             "value": 0.3,
             "learnPointCost": 5,
             "regretPointCost": 1,
-            "unlockLevel": 25
+            "unlockLevel": 0
           },
           {
             "type": "gear_attribute",
@@ -1907,213 +1983,213 @@
             "value": 0.4,
             "learnPointCost": 5,
             "regretPointCost": 1,
-            "unlockLevel": 25
+            "unlockLevel": 0
           }
         ]
       },
+      {
+        "type": "tiered",
+        "id": "Horde_Mastery",
+        "name": "Horde Reaping",
+        "tiers": [
           {
-            "type": "tiered",
-            "id": "Horde_Mastery",
-            "name": "Horde Reaping",
-            "tiers": [
-              {
-                "type": "player_stat",
-                "stat": "SOUL_CHANCE",
-                "value": 0.5,
-                "enemy": "@the_vault:mob_type/horde",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-              {
-                "type": "player_stat",
-                "stat": "SOUL_CHANCE",
-                "value": 1.0,
-                "enemy": "@the_vault:mob_type/horde",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-              {
-                "type": "player_stat",
-                "stat": "SOUL_CHANCE",
-                "value": 1.5,
-                "enemy": "@the_vault:mob_type/horde",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-              {
-                "type": "player_stat",
-                "stat": "SOUL_CHANCE",
-                "value": 2.0,
-                "enemy": "@the_vault:mob_type/horde",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-              {
-                "type": "player_stat",
-                "stat": "SOUL_CHANCE",
-                "value": 2.5,
-                "enemy": "@the_vault:mob_type/horde",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              }
-            ]
+            "type": "player_stat",
+            "stat": "SOUL_CHANCE",
+            "value": 0.5,
+            "enemy": "@the_vault:mob_type/horde",
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
           },
           {
-            "type": "tiered",
-            "id": "Assassin_Mastery",
-            "name": "Assassin Mastery",
-            "tiers": [
-              {
-                "type": "player_stat",
-                "stat": "STUN_CHANCE",
-                "value": 0.05,
-                "enemy": "@the_vault:mob_type/assassin",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-              {
-                "type": "player_stat",
-                "stat": "STUN_CHANCE",
-                "value": 0.1,
-                "enemy": "@the_vault:mob_type/assassin",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-              {
-                "type": "player_stat",
-                "stat": "STUN_CHANCE",
-                "value": 0.15,
-                "enemy": "@the_vault:mob_type/assassin",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-              {
-                "type": "player_stat",
-                "stat": "STUN_CHANCE",
-                "value": 0.2,
-                "enemy": "@the_vault:mob_type/assassin",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-              {
-                "type": "player_stat",
-                "stat": "STUN_CHANCE",
-                "value": 0.25,
-                "enemy": "@the_vault:mob_type/assassin",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              }
-            ]
+            "type": "player_stat",
+            "stat": "SOUL_CHANCE",
+            "value": 1.0,
+            "enemy": "@the_vault:mob_type/horde",
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
           },
           {
-            "type": "tiered",
-            "id": "Dungeon_Mastery",
-            "name": "Dungeon Mastery",
-            "tiers": [
-              {
-                "type": "player_stat",
-                "stat": "RESISTANCE",
-                "value": 0.05,
-                "enemy": "@the_vault:mob_type/dungeon",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-              {
-                "type": "player_stat",
-                "stat": "RESISTANCE",
-                "value": 0.1,
-                "enemy": "@the_vault:mob_type/dungeon",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-              {
-                "type": "player_stat",
-                "stat": "RESISTANCE",
-                "value": 0.15,
-                "enemy": "@the_vault:mob_type/dungeon",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-              {
-                "type": "player_stat",
-                "stat": "RESISTANCE",
-                "value": 0.2,
-                "enemy": "@the_vault:mob_type/dungeon",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-              {
-                "type": "player_stat",
-                "stat": "RESISTANCE",
-                "value": 0.25,
-                "enemy": "@the_vault:mob_type/dungeon",
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              }
-            ]
+            "type": "player_stat",
+            "stat": "SOUL_CHANCE",
+            "value": 1.5,
+            "enemy": "@the_vault:mob_type/horde",
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
           },
           {
-            "type": "tiered",
-            "id": "Champion_Mastery",
-            "name": "Champion Mastery",
-            "tiers": [
-              {
-                "type": "gear_attribute",
-                "attribute": "the_vault:damage_champion",
-                "value": 0.1,
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-              {
-                "type": "gear_attribute",
-                "attribute": "the_vault:damage_champion",
-                "value": 0.2,
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-              {
-                "type": "gear_attribute",
-                "attribute": "the_vault:damage_champion",
-                "value": 0.3,
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-              {
-                "type": "gear_attribute",
-                "attribute": "the_vault:damage_champion",
-                "value": 0.4,
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              },
-              {
-                "type": "gear_attribute",
-                "attribute": "the_vault:damage_champion",
-                "value": 0.5,
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "unlockLevel": 0
-              }
-            ]
+            "type": "player_stat",
+            "stat": "SOUL_CHANCE",
+            "value": 2.0,
+            "enemy": "@the_vault:mob_type/horde",
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
           },
+          {
+            "type": "player_stat",
+            "stat": "SOUL_CHANCE",
+            "value": 2.5,
+            "enemy": "@the_vault:mob_type/horde",
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
+          }
+        ]
+      },
+      {
+        "type": "tiered",
+        "id": "Assassin_Mastery",
+        "name": "Assassin Mastery",
+        "tiers": [
+          {
+            "type": "player_stat",
+            "stat": "STUN_CHANCE",
+            "value": 0.05,
+            "enemy": "@the_vault:mob_type/assassin",
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
+          },
+          {
+            "type": "player_stat",
+            "stat": "STUN_CHANCE",
+            "value": 0.1,
+            "enemy": "@the_vault:mob_type/assassin",
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
+          },
+          {
+            "type": "player_stat",
+            "stat": "STUN_CHANCE",
+            "value": 0.15,
+            "enemy": "@the_vault:mob_type/assassin",
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
+          },
+          {
+            "type": "player_stat",
+            "stat": "STUN_CHANCE",
+            "value": 0.2,
+            "enemy": "@the_vault:mob_type/assassin",
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
+          },
+          {
+            "type": "player_stat",
+            "stat": "STUN_CHANCE",
+            "value": 0.25,
+            "enemy": "@the_vault:mob_type/assassin",
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
+          }
+        ]
+      },
+      {
+        "type": "tiered",
+        "id": "Dungeon_Mastery",
+        "name": "Dungeon Mastery",
+        "tiers": [
+          {
+            "type": "player_stat",
+            "stat": "RESISTANCE",
+            "value": 0.05,
+            "enemy": "@the_vault:mob_type/dungeon",
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
+          },
+          {
+            "type": "player_stat",
+            "stat": "RESISTANCE",
+            "value": 0.1,
+            "enemy": "@the_vault:mob_type/dungeon",
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
+          },
+          {
+            "type": "player_stat",
+            "stat": "RESISTANCE",
+            "value": 0.15,
+            "enemy": "@the_vault:mob_type/dungeon",
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
+          },
+          {
+            "type": "player_stat",
+            "stat": "RESISTANCE",
+            "value": 0.2,
+            "enemy": "@the_vault:mob_type/dungeon",
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
+          },
+          {
+            "type": "player_stat",
+            "stat": "RESISTANCE",
+            "value": 0.25,
+            "enemy": "@the_vault:mob_type/dungeon",
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
+          }
+        ]
+      },
+      {
+        "type": "tiered",
+        "id": "Champion_Mastery",
+        "name": "Champion Mastery",
+        "tiers": [
+          {
+            "type": "gear_attribute",
+            "attribute": "the_vault:damage_champion",
+            "value": 0.1,
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
+          },
+          {
+            "type": "gear_attribute",
+            "attribute": "the_vault:damage_champion",
+            "value": 0.2,
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
+          },
+          {
+            "type": "gear_attribute",
+            "attribute": "the_vault:damage_champion",
+            "value": 0.3,
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
+          },
+          {
+            "type": "gear_attribute",
+            "attribute": "the_vault:damage_champion",
+            "value": 0.4,
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
+          },
+          {
+            "type": "gear_attribute",
+            "attribute": "the_vault:damage_champion",
+            "value": 0.5,
+            "learnPointCost": 1,
+            "regretPointCost": 1,
+            "unlockLevel": 0
+          }
+        ]
+      },
       {
         "type": "tiered",
         "id": "Weakness_Affinity",
@@ -3929,70 +4005,70 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "lightning_damage",
             "percentDamageDealt": 2.1,
             "learnPointCost": 2,
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "lightning_damage",
             "percentDamageDealt": 2.2,
             "learnPointCost": 2,
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "lightning_damage",
             "percentDamageDealt": 2.3,
             "learnPointCost": 2,
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "lightning_damage",
             "percentDamageDealt": 2.4,
             "learnPointCost": 2,
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "lightning_damage",
             "percentDamageDealt": 2.5,
             "learnPointCost": 2,
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "lightning_damage",
             "percentDamageDealt": 2.6,
             "learnPointCost": 2,
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "lightning_damage",
             "percentDamageDealt": 2.7,
             "learnPointCost": 2,
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "lightning_damage",
             "percentDamageDealt": 2.8,
             "learnPointCost": 2,
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "lightning_damage",
             "percentDamageDealt": 2.9,
             "learnPointCost": 2,
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "lightning_damage",
             "percentDamageDealt": 3.0,
             "learnPointCost": 2,
@@ -6109,7 +6185,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "low_mana_damage",
             "damageIncrease": 1.5,
             "manaThreshold": 0.2,
@@ -6118,7 +6194,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "low_mana_damage",
             "damageIncrease": 1.75,
             "manaThreshold": 0.2,
@@ -6127,7 +6203,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "low_mana_damage",
             "damageIncrease": 2.0,
             "manaThreshold": 0.2,
@@ -7002,7 +7078,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7011,7 +7087,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7020,7 +7096,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7029,7 +7105,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7038,7 +7114,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7047,7 +7123,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7056,7 +7132,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7065,7 +7141,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7074,7 +7150,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7083,7 +7159,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7092,7 +7168,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7101,7 +7177,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7110,7 +7186,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7119,7 +7195,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7128,7 +7204,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7137,7 +7213,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7146,7 +7222,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7155,7 +7231,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7164,7 +7240,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7173,7 +7249,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7182,7 +7258,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7191,7 +7267,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7200,7 +7276,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7209,7 +7285,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7218,7 +7294,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -7227,7 +7303,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "mana_per_looted_container",
             "tileGroupId": "the_vault:chest",
             "displayName": "Chest",
@@ -10725,7 +10801,7 @@
         "type": "tiered",
         "id": "Lucky_Momentum",
         "name": "Lucky Momentum",
-        "maxLearnableTier":  4,
+        "maxLearnableTier": 4,
         "tiers": [
           {
             "type": "stack_on_hit_talent",
@@ -10736,7 +10812,7 @@
             "maxStacks": 2,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_1"
           },
           {
@@ -10748,7 +10824,7 @@
             "maxStacks": 4,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_2"
           },
           {
@@ -10760,7 +10836,7 @@
             "maxStacks": 6,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_3"
           },
           {
@@ -10772,7 +10848,7 @@
             "maxStacks": 8,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_4"
           },
           {
@@ -10784,7 +10860,7 @@
             "maxStacks": 10,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_5"
           },
           {
@@ -10796,7 +10872,7 @@
             "maxStacks": 12,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_6"
           },
           {
@@ -10808,7 +10884,7 @@
             "maxStacks": 14,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_7"
           },
           {
@@ -10820,7 +10896,7 @@
             "maxStacks": 16,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_8"
           },
           {
@@ -10832,7 +10908,7 @@
             "maxStacks": 18,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_9"
           },
           {
@@ -10844,7 +10920,7 @@
             "maxStacks": 20,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_10"
           },
           {
@@ -10856,7 +10932,7 @@
             "maxStacks": 22,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_11"
           },
           {
@@ -10868,7 +10944,7 @@
             "maxStacks": 24,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_12"
           },
           {
@@ -10880,7 +10956,7 @@
             "maxStacks": 26,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_13"
           },
           {
@@ -10892,7 +10968,7 @@
             "maxStacks": 28,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_14"
           },
           {
@@ -10904,7 +10980,7 @@
             "maxStacks": 30,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_15"
           },
           {
@@ -10916,7 +10992,7 @@
             "maxStacks": 32,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_16"
           },
           {
@@ -10928,7 +11004,7 @@
             "maxStacks": 34,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_17"
           },
           {
@@ -10940,7 +11016,7 @@
             "maxStacks": 36,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_18"
           },
           {
@@ -10952,7 +11028,7 @@
             "maxStacks": 38,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_19"
           },
           {
@@ -10964,7 +11040,7 @@
             "maxStacks": 40,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_20"
           },
           {
@@ -10976,7 +11052,7 @@
             "maxStacks": 42,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_21"
           },
           {
@@ -10988,7 +11064,7 @@
             "maxStacks": 44,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_22"
           },
           {
@@ -11000,7 +11076,7 @@
             "maxStacks": 46,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_23"
           },
           {
@@ -11012,7 +11088,7 @@
             "maxStacks": 48,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_24"
           },
           {
@@ -11024,7 +11100,7 @@
             "maxStacks": 50,
             "learnPointCost": 2,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lucky_momentum_25"
           }
         ]
@@ -11563,7 +11639,7 @@
             "unlockLevel": 0,
             "id": "voltaic_impact_20"
           },
-           {
+          {
             "type": "voltaic_impact",
             "collisionDamageIncrease": 4.4,
             "learnPointCost": 1,
@@ -11571,7 +11647,7 @@
             "unlockLevel": 0,
             "id": "voltaic_impact_21"
           },
-           {
+          {
             "type": "voltaic_impact",
             "collisionDamageIncrease": 4.6,
             "learnPointCost": 1,
@@ -11579,7 +11655,7 @@
             "unlockLevel": 0,
             "id": "voltaic_impact_22"
           },
-           {
+          {
             "type": "voltaic_impact",
             "collisionDamageIncrease": 4.8,
             "learnPointCost": 1,
@@ -11587,7 +11663,7 @@
             "unlockLevel": 0,
             "id": "voltaic_impact_23"
           },
-           {
+          {
             "type": "voltaic_impact",
             "collisionDamageIncrease": 5.0,
             "learnPointCost": 1,
@@ -12585,7 +12661,7 @@
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,
-            "id": "might_3"
+            "id": "might_greater_3"
           },
           {
             "type": "gear_attribute",
@@ -12594,7 +12670,7 @@
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,
-            "id": "might_4"
+            "id": "might_greater_4"
           }
         ]
       },
@@ -12990,7 +13066,7 @@
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,
-            "id": "intelligence_3"
+            "id": "intelligence_greater_3"
           },
           {
             "type": "gear_attribute",
@@ -12999,7 +13075,7 @@
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,
-            "id": "intelligence_4"
+            "id": "intelligence_greater_4"
           }
         ]
       },
@@ -13015,7 +13091,7 @@
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,
-            "id": "haste_3"
+            "id": "haste_greater_3"
           },
           {
             "type": "gear_attribute",
@@ -13024,7 +13100,7 @@
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,
-            "id": "haste_4"
+            "id": "haste_greater_4"
           },
           {
             "type": "gear_attribute",
@@ -13033,7 +13109,7 @@
             "learnPointCost": 2,
             "regretPointCost": 1,
             "unlockLevel": 0,
-            "id": "haste_5"
+            "id": "haste_greater_5"
           }
         ]
       },
@@ -13049,7 +13125,7 @@
             "learnPointCost": 2,
             "regretPointCost": 1,
             "unlockLevel": 0,
-            "id": "speed_3"
+            "id": "speed_greater_3"
           },
           {
             "type": "gear_attribute",
@@ -13058,7 +13134,7 @@
             "learnPointCost": 2,
             "regretPointCost": 1,
             "unlockLevel": 0,
-            "id": "speed_4"
+            "id": "speed_greater_4"
           },
           {
             "type": "gear_attribute",
@@ -13067,7 +13143,7 @@
             "learnPointCost": 2,
             "regretPointCost": 1,
             "unlockLevel": 0,
-            "id": "speed_5"
+            "id": "speed_greateer_5"
           },
           {
             "type": "gear_attribute",
@@ -13076,7 +13152,7 @@
             "learnPointCost": 2,
             "regretPointCost": 1,
             "unlockLevel": 0,
-            "id": "speed_6"
+            "id": "speed_greater_6"
           }
         ]
       },
@@ -13091,7 +13167,7 @@
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,
-            "id": "prudent_5"
+            "id": "prudent_greater_5"
           },
           {
             "type": "prudent",
@@ -13099,7 +13175,7 @@
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,
-            "id": "prudent_6"
+            "id": "prudent_greater_6"
           },
           {
             "type": "prudent",
@@ -13107,7 +13183,7 @@
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,
-            "id": "prudent_7"
+            "id": "prudent_greater_7"
           },
           {
             "type": "prudent",
@@ -13115,7 +13191,7 @@
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0,
-            "id": "prudent_8"
+            "id": "prudent_greater_8"
           }
         ]
       },
@@ -13805,7 +13881,7 @@
             "unlockLevel": 0,
             "id": "executioner_6"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 0.8,
@@ -13814,7 +13890,7 @@
             "unlockLevel": 0,
             "id": "executioner_7"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 0.85,
@@ -13823,7 +13899,7 @@
             "unlockLevel": 0,
             "id": "executioner_8"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 0.9,
@@ -13832,7 +13908,7 @@
             "unlockLevel": 0,
             "id": "executioner_9"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 0.95,
@@ -13850,7 +13926,7 @@
             "unlockLevel": 0,
             "id": "executioner_11"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.05,
@@ -13859,7 +13935,7 @@
             "unlockLevel": 0,
             "id": "executioner_12"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.1,
@@ -13868,7 +13944,7 @@
             "unlockLevel": 0,
             "id": "executioner_13"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.15,
@@ -13877,7 +13953,7 @@
             "unlockLevel": 0,
             "id": "executioner_14"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.2,
@@ -13886,7 +13962,7 @@
             "unlockLevel": 0,
             "id": "executioner_15"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 0.75,
@@ -13895,7 +13971,7 @@
             "unlockLevel": 0,
             "id": "executioner_16"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.25,
@@ -13904,7 +13980,7 @@
             "unlockLevel": 0,
             "id": "executioner_17"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.3,
@@ -13913,7 +13989,7 @@
             "unlockLevel": 0,
             "id": "executioner_18"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.35,
@@ -13922,7 +13998,7 @@
             "unlockLevel": 0,
             "id": "executioner_19"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.4,
@@ -13931,7 +14007,7 @@
             "unlockLevel": 0,
             "id": "executioner_20"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.45,
@@ -13940,7 +14016,7 @@
             "unlockLevel": 0,
             "id": "executioner_21"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.5,
@@ -13949,7 +14025,7 @@
             "unlockLevel": 0,
             "id": "executioner_22"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.55,
@@ -13958,7 +14034,7 @@
             "unlockLevel": 0,
             "id": "executioner_6"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.6,
@@ -13967,7 +14043,7 @@
             "unlockLevel": 0,
             "id": "executioner_23"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.65,
@@ -13976,7 +14052,7 @@
             "unlockLevel": 0,
             "id": "executioner_24"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.7,
@@ -13985,7 +14061,7 @@
             "unlockLevel": 0,
             "id": "executioner_25"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 0.75,
@@ -13994,7 +14070,7 @@
             "unlockLevel": 0,
             "id": "executioner_26"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.75,
@@ -14003,7 +14079,7 @@
             "unlockLevel": 0,
             "id": "executioner_27"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.8,
@@ -14012,7 +14088,7 @@
             "unlockLevel": 0,
             "id": "executioner_28"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.85,
@@ -14021,7 +14097,7 @@
             "unlockLevel": 0,
             "id": "executioner_29"
           },
-           {
+          {
             "type": "low_target_health_damage",
             "healthThreshold": 0.5,
             "damageIncrease": 1.9,
@@ -14029,291 +14105,6 @@
             "regretPointCost": 1,
             "unlockLevel": 0,
             "id": "executioner_30"
-          }
-        ]
-      },
-      {
-        "type": "tiered",
-        "id": "Potent_Elixir",
-        "name": "Potent Elixir",
-        "maxLearnableTier": 3,
-        "tiers": [
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 4.0,
-            "additionalCooldownReduction": 0.04,
-            "additionalAbilityLevels": 1,
-            "additionalFlatMana": 20,
-            "additionalPercentMana": 0.1,
-            "additionalDuration": 100,
-            "additionalAmplifier": 1,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 8.0,
-            "additionalCooldownReduction": 0.08,
-            "additionalAbilityLevels": 2,
-            "additionalFlatMana": 40,
-            "additionalPercentMana": 0.15,
-            "additionalDuration": 200,
-            "additionalAmplifier": 2,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 12.0,
-            "additionalCooldownReduction": 0.12,
-            "additionalAbilityLevels": 3,
-            "additionalFlatMana": 60,
-            "additionalPercentMana": 0.2,
-            "additionalDuration": 300,
-            "additionalAmplifier": 3,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 16.0,
-            "additionalCooldownReduction": 0.13,
-            "additionalAbilityLevels": 4,
-            "additionalFlatMana": 80,
-            "additionalPercentMana": 0.22,
-            "additionalDuration": 360,
-            "additionalAmplifier": 4,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 20.0,
-            "additionalCooldownReduction": 0.14,
-            "additionalAbilityLevels": 5,
-            "additionalFlatMana": 100,
-            "additionalPercentMana": 0.24,
-            "additionalDuration": 500,
-            "additionalAmplifier": 4,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 24.0,
-            "additionalCooldownReduction": 0.14,
-            "additionalAbilityLevels": 5,
-            "additionalFlatMana": 120,
-            "additionalPercentMana": 0.25,
-            "additionalDuration": 420,
-            "additionalAmplifier": 4,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 28.0,
-            "additionalCooldownReduction": 0.15,
-            "additionalAbilityLevels": 5,
-            "additionalFlatMana": 140,
-            "additionalPercentMana": 0.26,
-            "additionalDuration": 480,
-            "additionalAmplifier": 5,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 32.0,
-            "additionalCooldownReduction": 0.16,
-            "additionalAbilityLevels": 5,
-            "additionalFlatMana": 160,
-            "additionalPercentMana": 0.27,
-            "additionalDuration": 540,
-            "additionalAmplifier": 5,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 36.0,
-            "additionalCooldownReduction": 0.17,
-            "additionalAbilityLevels": 6,
-            "additionalFlatMana": 180,
-            "additionalPercentMana": 0.28,
-            "additionalDuration": 600,
-            "additionalAmplifier": 5,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 40.0,
-            "additionalCooldownReduction": 0.18,
-            "additionalAbilityLevels": 7,
-            "additionalFlatMana": 200,
-            "additionalPercentMana": 0.29,
-            "additionalDuration": 660,
-            "additionalAmplifier": 6,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "potent_elixir",
-            "additionalAbsorptionHearts": 44.0,
-            "additionalCooldownReduction": 0.19,
-            "additionalAbilityLevels": 8,
-            "additionalFlatMana": 220,
-            "additionalPercentMana": 0.3,
-            "additionalDuration": 720,
-            "additionalAmplifier": 6,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          }
-        ]
-      },
-      {
-        "type": "tiered",
-        "id": "Healthy_Elixir",
-        "name": "Healthy Elixir",
-        "maxLearnableTier": 3,
-        "tiers": [
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.2,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.3,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.4,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.43,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.46,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.49,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.52,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.55,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.58,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.61,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.64,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.67,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.7,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.73,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.76,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.79,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.82,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
-          },
-          {
-            "type": "healthy_elixir",
-            "additionalMaxHealthHealed": 0.85,
-            "learnPointCost": 1,
-            "regretPointCost": 1,
-            "unlockLevel": 20
           }
         ]
       },
@@ -14365,7 +14156,7 @@
             "value": 2.25,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_5"
           },
           {
@@ -14374,7 +14165,7 @@
             "value": 2.5,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_6"
           },
           {
@@ -14383,7 +14174,7 @@
             "value": 2.75,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_7"
           },
           {
@@ -14392,7 +14183,7 @@
             "value": 3.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_8"
           },
           {
@@ -14401,7 +14192,7 @@
             "value": 3.25,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_9"
           },
           {
@@ -14410,7 +14201,7 @@
             "value": 3.5,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_10"
           },
           {
@@ -14419,7 +14210,7 @@
             "value": 3.75,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_11"
           },
           {
@@ -14428,7 +14219,7 @@
             "value": 4.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_12"
           },
           {
@@ -14437,7 +14228,7 @@
             "value": 4.25,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_13"
           },
           {
@@ -14446,7 +14237,7 @@
             "value": 4.5,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_14"
           },
           {
@@ -14455,7 +14246,7 @@
             "value": 4.75,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_15"
           },
           {
@@ -14464,7 +14255,7 @@
             "value": 5.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_16"
           },
           {
@@ -14473,7 +14264,7 @@
             "value": 5.25,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_17"
           },
           {
@@ -14482,7 +14273,7 @@
             "value": 5.5,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_18"
           },
           {
@@ -14491,7 +14282,7 @@
             "value": 5.75,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_19"
           },
           {
@@ -14500,7 +14291,7 @@
             "value": 6.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_20"
           },
           {
@@ -14509,7 +14300,7 @@
             "value": 6.25,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_21"
           },
           {
@@ -14518,7 +14309,7 @@
             "value": 6.5,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_22"
           },
           {
@@ -14527,7 +14318,7 @@
             "value": 6.75,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_23"
           },
           {
@@ -14536,7 +14327,7 @@
             "value": 7.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_24"
           },
           {
@@ -14545,7 +14336,7 @@
             "value": 7.25,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_25"
           },
           {
@@ -14554,7 +14345,7 @@
             "value": 7.5,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_26"
           },
           {
@@ -14563,7 +14354,7 @@
             "value": 7.75,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_27"
           },
           {
@@ -14572,7 +14363,7 @@
             "value": 8.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_28"
           },
           {
@@ -14581,7 +14372,7 @@
             "value": 8.25,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_29"
           },
           {
@@ -14590,7 +14381,7 @@
             "value": 8.5,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "ransack_30"
           }
         ]
@@ -14643,7 +14434,7 @@
             "value": 1.1,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_5"
           },
           {
@@ -14652,7 +14443,7 @@
             "value": 1.2,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_6"
           },
           {
@@ -14661,7 +14452,7 @@
             "value": 1.3,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_7"
           },
           {
@@ -14670,7 +14461,7 @@
             "value": 1.4,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_8"
           },
           {
@@ -14679,7 +14470,7 @@
             "value": 1.5,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_9"
           },
           {
@@ -14688,7 +14479,7 @@
             "value": 1.6,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_10"
           },
           {
@@ -14697,7 +14488,7 @@
             "value": 1.7,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_11"
           },
           {
@@ -14706,7 +14497,7 @@
             "value": 1.8,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_12"
           },
           {
@@ -14715,7 +14506,7 @@
             "value": 1.9,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_13"
           },
           {
@@ -14724,7 +14515,7 @@
             "value": 2.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_14"
           },
           {
@@ -14733,7 +14524,7 @@
             "value": 2.1,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_15"
           },
           {
@@ -14742,7 +14533,7 @@
             "value": 2.2,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_16"
           },
           {
@@ -14751,7 +14542,7 @@
             "value": 2.3,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_17"
           },
           {
@@ -14760,7 +14551,7 @@
             "value": 2.4,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_18"
           },
           {
@@ -14769,7 +14560,7 @@
             "value": 2.5,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_19"
           },
           {
@@ -14778,7 +14569,7 @@
             "value": 2.6,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_20"
           },
           {
@@ -14787,7 +14578,7 @@
             "value": 2.7,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_21"
           },
           {
@@ -14796,7 +14587,7 @@
             "value": 2.8,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_22"
           },
           {
@@ -14805,7 +14596,7 @@
             "value": 2.9,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_23"
           },
           {
@@ -14814,7 +14605,7 @@
             "value": 3.0,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_24"
           },
           {
@@ -14823,7 +14614,7 @@
             "value": 3.1,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_25"
           },
           {
@@ -14832,7 +14623,7 @@
             "value": 3.2,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_26"
           },
           {
@@ -14841,7 +14632,7 @@
             "value": 3.3,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_27"
           },
           {
@@ -14850,7 +14641,7 @@
             "value": 3.4,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_28"
           },
           {
@@ -14859,7 +14650,7 @@
             "value": 3.5,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_29"
           },
           {
@@ -14868,7 +14659,7 @@
             "value": 3.6,
             "learnPointCost": 1,
             "regretPointCost": 1,
-            "unlockLevel": 25,
+            "unlockLevel": 0,
             "id": "lunge_30"
           }
         ]
@@ -15331,7 +15122,7 @@
           }
         ]
       },
-       {
+      {
         "type": "tiered",
         "id": "Blood_Chakra",
         "name": "Blood Chakra",
@@ -15733,14 +15524,14 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "debuff_damage_bonus",
             "damageIncrease": 0.85,
             "learnPointCost": 1,
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "debuff_damage_bonus",
             "damageIncrease": 0.9,
             "learnPointCost": 1,
@@ -15817,7 +15608,7 @@
             "regretPointCost": 1,
             "unlockLevel": 0
           },
-           {
+          {
             "type": "debuff_damage_bonus",
             "damageIncrease": 1.45,
             "learnPointCost": 1,

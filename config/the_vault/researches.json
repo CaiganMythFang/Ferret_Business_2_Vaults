@@ -1,5 +1,38 @@
 {
     "MOD_RESEARCHES": [
+    {
+      "modIds": [
+          ],
+          "restrictions": {
+            "restricts": {
+              "HITTABILITY": false,
+              "BLOCK_INTERACTABILITY": false,
+              "USABILITY": false,
+              "CRAFTABILITY": false,
+              "ENTITY_INTERACTABILITY": false
+            }
+          },
+          "name": "Loot Manager",
+          "cost": 2,
+          "usesKnowledge": true
+        },
+         {
+          "modIds": [
+            "justdirethings"
+          ],
+          "restrictions": {
+            "restricts": {
+              "HITTABILITY": false,
+              "BLOCK_INTERACTABILITY": true,
+              "USABILITY": true,
+              "CRAFTABILITY": true,
+              "ENTITY_INTERACTABILITY": false
+            }
+          },
+          "name": "Just Dire Things",
+          "cost": 3,
+          "usesKnowledge": true
+        },
         {
             "modIds": [
                 "chunkymcchunkface",
@@ -1885,43 +1918,6 @@
             "blockRestrictions": {},
             "entityRestrictions": {},
             "name": "Auto Refill",
-            "cost": 1,
-            "usesKnowledge": true
-        },
-        {
-            "itemRestrictions": {
-                "lightmanscurrency:wallet_gold": {
-                    "restricts": {
-                        "HITTABILITY": false,
-                        "USABILITY": false,
-                        "CRAFTABILITY": true
-                    }
-                },
-                "lightmanscurrency:wallet_emerald": {
-                    "restricts": {
-                        "HITTABILITY": false,
-                        "USABILITY": false,
-                        "CRAFTABILITY": true
-                    }
-                },
-                "lightmanscurrency:wallet_diamond": {
-                    "restricts": {
-                        "HITTABILITY": false,
-                        "USABILITY": false,
-                        "CRAFTABILITY": true
-                    }
-                },
-                "lightmanscurrency:wallet_netherite": {
-                    "restricts": {
-                        "HITTABILITY": false,
-                        "USABILITY": false,
-                        "CRAFTABILITY": true
-                    }
-                }
-            },
-            "blockRestrictions": {},
-            "entityRestrictions": {},
-            "name": "Better Wallets",
             "cost": 1,
             "usesKnowledge": true
         },

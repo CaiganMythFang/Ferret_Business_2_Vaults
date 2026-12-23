@@ -147,6 +147,30 @@
                     },
                     "weight": 24
                 },
+                 {
+                    "value": {
+                        "item": {
+                            "ITEM": "the_vault:scepter",
+                            "AMOUNT": 1,
+                            "NBT": "{\"the_vault:gear_roll_type_pool\":\"blackmarket_omega\",\"the_vault:is_loot\":\"true\"}"
+                        },
+                        "minPrice": 700,
+                        "maxPrice": 1200
+                    },
+                    "weight": 24
+                },
+                 {
+                    "value": {
+                        "item": {
+                            "ITEM": "the_vault:dagger",
+                            "AMOUNT": 1,
+                            "NBT": "{\"the_vault:gear_roll_type_pool\":\"blackmarket_omega\",\"the_vault:is_loot\":\"true\"}"
+                        },
+                        "minPrice": 700,
+                        "maxPrice": 1200
+                    },
+                    "weight": 24
+                },
                 {
                     "value": {
                         "item": {
@@ -197,18 +221,6 @@
                 {
                     "value": {
                         "item": {
-                            "ITEM": "the_vault:bounty_pearl",
-                            "AMOUNT": 5,
-                            "NBT": "{}"
-                        },
-                        "minPrice": 1000,
-                        "maxPrice": 1800
-                    },
-                    "weight": 16
-                },
-                {
-                    "value": {
-                        "item": {
                             "ITEM": "the_vault:bitter_lemon",
                             "AMOUNT": 1,
                             "NBT": "{}"
@@ -223,18 +235,6 @@
         {
             "minLevel": 20,
             "shardTrades": [
-                 {
-                    "value": {
-                        "item": {
-                            "ITEM": "the_vault:boots",
-                            "AMOUNT": 1,
-                            "NBT": "{\"the_vault:gear_unique_pool\":\"woldsvaults:plague_steppers\",\"the_vault:gear_roll_type\":\"Unique\"}"
-                        },
-                        "minPrice": 10000,
-                        "maxPrice": 20000
-                    },
-                    "weight": 4
-                },
                 {
                     "value": {
                         "item": {
@@ -406,7 +406,7 @@
                 {
                     "value": {
                         "item": {
-                            "ITEM": "the_vault:vault_catalyst_chaos",
+                            "ITEM": "the_vault:crystal_seal_chaos",
                             "AMOUNT": 1,
                             "NBT": "{}"
                         },
@@ -561,6 +561,30 @@
                 {
                     "value": {
                         "item": {
+                            "ITEM": "the_vault:scepter",
+                            "AMOUNT": 1,
+                            "NBT": "{\"the_vault:gear_roll_type_pool\":\"blackmarket_omega\",\"the_vault:is_loot\":\"true\"}"
+                        },
+                        "minPrice": 1000,
+                        "maxPrice": 1600
+                    },
+                    "weight": 24
+                },
+                {
+                    "value": {
+                        "item": {
+                            "ITEM": "the_vault:dagger",
+                            "AMOUNT": 1,
+                            "NBT": "{\"the_vault:gear_roll_type_pool\":\"blackmarket_omega\",\"the_vault:is_loot\":\"true\"}"
+                        },
+                        "minPrice": 1000,
+                        "maxPrice": 1600
+                    },
+                    "weight": 24
+                },
+                {
+                    "value": {
+                        "item": {
                             "ITEM": "the_vault:artifact_fragment",
                             "AMOUNT": 1,
                             "NBT": "{}"
@@ -569,18 +593,6 @@
                         "maxPrice": 6000
                     },
                     "weight": 2
-                },
-                {
-                    "value": {
-                        "item": {
-                            "ITEM": "the_vault:bounty_pearl",
-                            "AMOUNT": 5,
-                            "NBT": "{}"
-                        },
-                        "minPrice": 1000,
-                        "maxPrice": 1800
-                    },
-                    "weight": 20
                 },
                 {
                     "value": {
@@ -635,18 +647,6 @@
         {
             "minLevel": 50,
             "shardTrades": [
-                {
-                    "value": {
-                        "item": {
-                            "ITEM": "the_vault:boots",
-                            "AMOUNT": 1,
-                            "NBT": "{\"the_vault:gear_unique_pool\":\"woldsvaults:plague_steppers\",\"the_vault:gear_roll_type\":\"Unique\"}"
-                        },
-                        "minPrice": 10000,
-                        "maxPrice": 20000
-                    },
-                    "weight": 4
-                },
                 {
                     "value": {
                         "item": {
@@ -854,7 +854,7 @@
                 {
                     "value": {
                         "item": {
-                            "ITEM": "the_vault:vault_catalyst_chaos",
+                            "ITEM": "the_vault:crystal_seal_chaos",
                             "AMOUNT": 1,
                             "NBT": "{}"
                         },
@@ -1006,6 +1006,30 @@
                     },
                     "weight": 24
                 },
+                 {
+                    "value": {
+                        "item": {
+                            "ITEM": "the_vault:scepter",
+                            "AMOUNT": 1,
+                            "NBT": "{\"the_vault:gear_roll_type_pool\":\"blackmarket_omega\",\"the_vault:is_loot\":\"true\"}"
+                        },
+                        "minPrice": 1600,
+                        "maxPrice": 2800
+                    },
+                    "weight": 24
+                },
+                 {
+                    "value": {
+                        "item": {
+                            "ITEM": "the_vault:dagger",
+                            "AMOUNT": 1,
+                            "NBT": "{\"the_vault:gear_roll_type_pool\":\"blackmarket_omega\",\"the_vault:is_loot\":\"true\"}"
+                        },
+                        "minPrice": 1600,
+                        "maxPrice": 2800
+                    },
+                    "weight": 24
+                },
                 {
                     "value": {
                         "item": {
@@ -1041,18 +1065,6 @@
                         "maxPrice": 6000
                     },
                     "weight": 2
-                },
-                {
-                    "value": {
-                        "item": {
-                            "ITEM": "the_vault:bounty_pearl",
-                            "AMOUNT": 5,
-                            "NBT": "{}"
-                        },
-                        "minPrice": 1000,
-                        "maxPrice": 1800
-                    },
-                    "weight": 20
                 },
                 {
                     "value": {
@@ -1203,18 +1215,6 @@
         {
             "minLevel": 75,
             "shardTrades": [
-                {
-                    "value": {
-                        "item": {
-                            "ITEM": "the_vault:boots",
-                            "AMOUNT": 1,
-                            "NBT": "{\"the_vault:gear_unique_pool\":\"woldsvaults:plague_steppers\",\"the_vault:gear_roll_type\":\"Unique\"}"
-                        },
-                        "minPrice": 10000,
-                        "maxPrice": 20000
-                    },
-                    "weight": 4
-                },
                 {
                     "value": {
                         "item": {
@@ -1446,7 +1446,7 @@
                 {
                     "value": {
                         "item": {
-                            "ITEM": "the_vault:vault_catalyst_chaos",
+                            "ITEM": "the_vault:crystal_seal_chaos",
                             "AMOUNT": 1,
                             "NBT": "{}"
                         },
@@ -1601,6 +1601,30 @@
                 {
                     "value": {
                         "item": {
+                            "ITEM": "the_vault:scepter",
+                            "AMOUNT": 1,
+                            "NBT": "{\"the_vault:gear_roll_type_pool\":\"blackmarket_omega\",\"the_vault:is_loot\":\"true\"}"
+                        },
+                        "minPrice": 1600,
+                        "maxPrice": 2800
+                    },
+                    "weight": 24
+                },
+                {
+                    "value": {
+                        "item": {
+                            "ITEM": "the_vault:dagger",
+                            "AMOUNT": 1,
+                            "NBT": "{\"the_vault:gear_roll_type_pool\":\"blackmarket_omega\",\"the_vault:is_loot\":\"true\"}"
+                        },
+                        "minPrice": 1600,
+                        "maxPrice": 2800
+                    },
+                    "weight": 24
+                },
+                {
+                    "value": {
+                        "item": {
                             "ITEM": "the_vault:plushie",
                             "AMOUNT": 1,
                             "NBT": "{\"the_vault:gear_roll_type_pool\":\"blackmarket_omega\",\"the_vault:is_loot\":\"true\"}"
@@ -1645,18 +1669,6 @@
                         "maxPrice": 6000
                     },
                     "weight": 2
-                },
-                {
-                    "value": {
-                        "item": {
-                            "ITEM": "the_vault:bounty_pearl",
-                            "AMOUNT": 5,
-                            "NBT": "{}"
-                        },
-                        "minPrice": 1000,
-                        "maxPrice": 1800
-                    },
-                    "weight": 20
                 },
                 {
                     "value": {
@@ -1795,6 +1807,18 @@
         {
             "minLevel": 101,
             "shardTrades": [
+                {
+                    "value": {
+                        "item": {
+                            "ITEM": "the_vault:vault_catalyst_infused",
+                            "AMOUNT": 1,
+                            "NBT": "{\"pool\":\"the_vault:black_market_omega\"}"
+                        },
+                        "minPrice": 1200,
+                        "maxPrice": 2400
+                    },
+                    "weight": 48
+                },
                 {
                     "value": {
                         "item": {
@@ -2022,6 +2046,30 @@
                         "maxPrice": 8000
                     },
                     "weight": 3
+                },
+                {
+                    "value": {
+                        "item": {
+                            "ITEM": "the_vault:scepter",
+                            "AMOUNT": 1,
+                            "NBT": "{\"the_vault:gear_roll_type_pool\":\"blackmarket_omega\",\"the_vault:is_loot\":\"true\"}"
+                        },
+                        "minPrice": 1600,
+                        "maxPrice": 2800
+                    },
+                    "weight": 24
+                },
+                {
+                    "value": {
+                        "item": {
+                            "ITEM": "the_vault:dagger",
+                            "AMOUNT": 1,
+                            "NBT": "{\"the_vault:gear_roll_type_pool\":\"blackmarket_omega\",\"the_vault:is_loot\":\"true\"}"
+                        },
+                        "minPrice": 1600,
+                        "maxPrice": 2800
+                    },
+                    "weight": 24
                 },
                 {
                     "value": {
@@ -2269,18 +2317,6 @@
                             "ITEM": "the_vault:plushie",
                             "AMOUNT": 1,
                             "NBT": "{\"the_vault:gear_unique_pool\":\"woldsvaults:safer_spaces\",\"the_vault:gear_roll_type\":\"Unique\"}"
-                        },
-                        "minPrice": 10000,
-                        "maxPrice": 20000
-                    },
-                    "weight": 4
-                },
-                {
-                    "value": {
-                        "item": {
-                            "ITEM": "the_vault:boots",
-                            "AMOUNT": 1,
-                            "NBT": "{\"the_vault:gear_unique_pool\":\"woldsvaults:plague_steppers\",\"the_vault:gear_roll_type\":\"Unique\"}"
                         },
                         "minPrice": 10000,
                         "maxPrice": 20000
